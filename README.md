@@ -52,12 +52,12 @@ Private engineering control plane and workspace platform for project-scoped AI-a
 
 [View project showcase →](https://github.com/Karamalawaj/saas-engineering-hub-showcase)
 
-### [Invoice & Operations Management System](https://github.com/Karamalawaj/invoice-app-showcase) · 2026 🔒
-Internal business application covering customer/company records, invoice creation, payment receipts, VAT and discounts, account follow-up, printable statements, archiving, and Excel reporting.
+### [Cloud Invoice SaaS — Multi-Tenant Business Operations](https://github.com/Karamalawaj/invoice-app-showcase) · 2026 🔒
+Cloud-based, white-label invoicing and financial operations platform with independent company workspaces and a separate owner control plane. Supports invoices, receipts, quotations, client accounts, reporting, role-based access, company onboarding, subscriptions and tenant-specific data storage.
 
-**Built with:** Python · Flask · SQLite · JavaScript · Bootstrap 5 · openpyxl
+**Built with:** Python · Flask · SQLite · Jinja2 · JavaScript · Bootstrap · Gunicorn · Nginx · Oracle Cloud
 
-[View project showcase →](https://github.com/Karamalawaj/invoice-app-showcase)
+[View project showcase and current product screenshots →](https://github.com/Karamalawaj/invoice-app-showcase)
 
 ### [HealHub](https://github.com/Karamalawaj/healhub-showcase) · 2025 🔒
 Arabic-first multi-clinic healthcare prototype with separate patient/doctor experiences, schedule-aware appointments, prescriptions, community features, ratings, and notifications.
