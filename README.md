@@ -1,8 +1,12 @@
 <div align="center">
 
+<img src="assets/KRM-spectrum-HD.webp" alt="KRM — Software & AI Solutions" width="340">
+
+**KRM · Software & AI Solutions**
+
 # Karam Alawaj
 
-### AI-Native Software Engineer
+### AI-Native Software Engineer · Founder of KRM
 
 Building practical software with **Flutter, Python, APIs, databases, and AI-assisted engineering workflows**.
 
